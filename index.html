@@ -986,7 +986,7 @@ if(document.fonts&&document.fonts.load)Promise.race([document.fonts.load('40px J
 
 // ================= 순위표 (구글 시트 연결) =================
 // 👇 구글 시트 Apps Script를 배포한 뒤 받은 "웹 앱 URL"을 따옴표 안에 붙여넣으세요. 비워두면 기록은 각자 기기에만 저장돼요.
-const SHEET_URL='';
+const SHEET_URL='https://script.google.com/macros/s/AKfycbz0NkcF0mqy-SSiQXeypo5WWwZhs62srr2ksbJGMAXLu5StN93j3WQT-AlTsToA_XBu/exec';
 let uid=LS('haruDevice');if(!uid){uid='d'+Math.random().toString(36).slice(2,10)+Date.now().toString(36);LS('haruDevice',uid)}
 let pollT=null,reqN=0;
 const NOTE_EXTRA=()=>SHEET_URL?'':' (지금은 순위표가 연결되지 않아 내 기록만 보여요)';
